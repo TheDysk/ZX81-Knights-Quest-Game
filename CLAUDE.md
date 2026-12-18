@@ -5,9 +5,9 @@ This file is for Claude when working on this project. Read it before you change 
 ## Project
 
 - **What:** Knights Quest, a top-down adventure for the **Sinclair ZX81 (16K)**, in ZX81 BASIC. It is compiled to Z80 machine code with the author's **ZX81 BASIC Toolkit** compiler, `zx81c`: https://github.com/TheDysk/ZX81-Toolkit. The rules below come from that compiler's README. Check it when unsure, because the compiler is the final authority.
-- **Main file:** `KnightsQuest-Complete.txt`. This is the only source file.
-- **Build:** `zx81c KnightsQuest-Complete.txt KnightsQuest.p`. Add `--run` to start the emulator set in `ZX81Toolkit.ini`.
-- **Plain BASIC build:** `zx81c --basic-only KnightsQuest-Complete.txt KQBasic.p`. This runs in the ZX81's own interpreter. **The game must work both ways**, so any change has to behave the same compiled and interpreted.
+- **Main file:** `ZX81-KnightsQuest-V1.0.txt`. This is the only source file.
+- **Build:** `zx81c ZX81-KnightsQuest-V1.0.txt KnightsQuest.p`. Add `--run` to start the emulator set in `ZX81Toolkit.ini`.
+- **Plain BASIC build:** `zx81c --basic-only ZX81-KnightsQuest-V1.0.txt KQBasic.p`. This runs in the ZX81's own interpreter. **The game must work both ways**, so any change has to behave the same compiled and interpreted.
 - **Origin:** A ZX81 re-imagining of *The Adventure* (1986, Microsoft BASIC on an ICL DRS 20, later converted to QB64). Background and the original source are at https://github.com/TheDysk/QB64---Game---The-Adventure. Keep the spirit of that game: an 80 × 80 world, monsters you can fight or bribe, inns, and a Wizard holding a captive.
 - **Goals, in priority order:** (1) it must run correctly on a ZX81 and when compiled; (2) the smallest memory use; (3) speed. Never remove gameplay to save space.
 

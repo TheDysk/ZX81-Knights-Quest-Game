@@ -34,17 +34,21 @@ The original game, its recovered 1986 source and the full story are here:
 ### What you need
 
 - A ZX81 with a **16K RAM pack**, or an emulator such as **EightyOne**.
-- The **[ZX81 BASIC Toolkit](https://github.com/TheDysk/ZX81-Toolkit)** (Windows, .NET Framework 4). Its compiler reads this listing directly, including `@labels` instead of line numbers, `#` comment lines and `\xx` character escapes.
+- To compile the game yourself: the **[ZX81 BASIC Toolkit](https://github.com/TheDysk/ZX81-Toolkit)** (Windows, .NET Framework 4). Its compiler reads this listing directly, including `@labels` instead of line numbers, `#` comment lines and `\xx` character escapes.
+
+### Play the ready-made version
+
+If you don't want to compile the game yourself, download **[`ZX81-KnightsQuest-V1.0.P`](ZX81-KnightsQuest-V1.0.P)** from this repository. On GitHub, click the file, then the **Download raw file** button. It's the compiled machine code version, ready to run. Load it into an emulator such as EightyOne, and it starts by itself.
 
 ### Compiling it
 
-GUI: open `KnightsQuest-Complete.txt` in **ZX81BasicCompiler.exe** and press **F5**, or press **Ctrl+F5** to compile and start your emulator.
+GUI: open `ZX81-KnightsQuest-V1.0.txt` in **ZX81BasicCompiler.exe** and press **F5**, or press **Ctrl+F5** to compile and start your emulator.
 
 Command line:
 
 ```
-zx81c KnightsQuest-Complete.txt KnightsQuest.p
-zx81c KnightsQuest-Complete.txt KnightsQuest.p --run     (compile, then start the emulator)
+zx81c ZX81-KnightsQuest-V1.0.txt ZX81-KnightsQuest-V1.0.P
+zx81c ZX81-KnightsQuest-V1.0.txt ZX81-KnightsQuest-V1.0.P --run     (compile, then start the emulator)
 ```
 
 The listing starts with a `#STRICT_INT` line, so it's compiled in **integer only** mode, the fastest of the compiler's three number modes. The game only uses whole numbers. The compiled program starts by itself after `LOAD`.
@@ -54,7 +58,7 @@ The listing starts with a `#STRICT_INT` line, so it's compiled in **integer only
 To test the game in the ZX81's own BASIC, without compiling it:
 
 ```
-zx81c --basic-only KnightsQuest-Complete.txt KnightsQuestBasic.p
+zx81c --basic-only ZX81-KnightsQuest-V1.0.txt KnightsQuestBasic.p
 ```
 
 Load the `.p` file and it runs. Interpreted BASIC is much slower, but it plays the same way. The same seed gives a different map compiled and interpreted, because the compiler uses its own fast random number generator.
@@ -151,7 +155,8 @@ Press **Y** to play again with the next seed (seed + 1), giving you a new world.
 
 | File | Description |
 |------|-------------|
-| `KnightsQuest-Complete.txt` | The full game listing in ZX81 BASIC text format. |
+| `ZX81-KnightsQuest-V1.0.txt` | The full game listing in ZX81 BASIC text format. |
+| `ZX81-KnightsQuest-V1.0.P` | The compiled game, ready to run in an emulator. |
 | `README.md` | This file. |
 | `CLAUDE.md` | Notes for working on the code with Claude: conventions, memory layout and constraints. |
 
